@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Place Order</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>📝 Order Form</h1>
+    <form action="OrderController" method="post">
+        <input type="text" name="name" placeholder="Your Name" required><br>
+        <input type="text" name="product" placeholder="Product Name" required><br>
+        <textarea name="feedback" placeholder="Your feedback"></textarea><br>
+        <div class="stars">
+            <span onclick="rate(1)">★</span>
+            <span onclick="rate(2)">★</span>
+            <span onclick="rate(3)">★</span>
+            <span onclick="rate(4)">★</span>
+            <span onclick="rate(5)">★</span>
+        </div>
+        <input type="hidden" name="stars" id="stars">
+        <button type="submit">Place Order</button>
+    </form>
+</body>
+</html>
